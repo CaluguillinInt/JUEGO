@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Encuesta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>¡Bienvenido al Juego de Encuesta!</h1>
+        <p>Responde las preguntas correctamente antes de que se acabe el tiempo. ¡Buena suerte!</p>
+        <div id="timer">Tiempo restante: 10s</div>
+        <div id="question-container">
+            <h2 id="question">Pregunta aquí</h2>
+            <input type="text" id="answer-input" placeholder="Tu respuesta">
+            <button id="submit-btn">Responder</button>
+        </div>
+        <div id="result"></div>
+        <div id="score">Puntuación: 0/10</div>
+        <button id="next-btn" style="display: none;">Siguiente</button>
+    </div>
+    <!-- Audio de fondo -->
+    <audio id="background-audio" loop>
+        <source src="sonidos/over.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
